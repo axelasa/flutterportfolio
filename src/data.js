@@ -245,10 +245,10 @@ export const archivedProjects = [
 // download and rating figures come from the live Google Play listings
 // (LCT Africa 50K+ and 4.2, My1Health 5K+, CraftMySkin 10+ and 4.8).
 export const stats = [
-  [String(projects.length), "apps live in the stores right now"],
-  ["55K+", "downloads between them"],
-  ["4.5", "average rating where people left one"],
-  ["3", "industries: media, beauty and healthcare"],
+  [String(projects.filter((project) => project.app).length), "mobile applications showcased"],
+  [String(projects.filter((project) => project.website).length), "web platform showcased"],
+  [String(new Set(projects.map((project) => project.category)).size), "industries in selected work"],
+  ["2", "mobile platforms: iOS and Android"],
 ];
 
 export const processSteps = [
@@ -285,7 +285,7 @@ export const faqs = [
   ],
   [
     "Do you work with clients outside Kenya?",
-    "Yes. I work remotely with clients across Africa, Europe, and North America, as well as in the UAE and Saudi Arabia. I keep my hours flexible for your timezone. We communicate on WhatsApp, email, or video, whichever suits you.",
+    "Yes. I am based in Kenya and available for international remote engagements, including Africa, Europe, North America and the Middle East. We agree on communication hours and delivery expectations before starting.",
   ],
   [
     "What do you need from me to start?",
