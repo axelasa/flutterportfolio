@@ -260,17 +260,16 @@ function Hero() {
             <span className="status-dot" /> Taking on new projects
           </span>
           <span>
-            Mobile &amp; web developer · Kenya,&nbsp;
+            Senior Mobile &amp; Fintech Engineer · Kenya,&nbsp;
             <LocalTime />
           </span>
         </p>
         <div className="hero-main">
           <h1 id="hero-heading">
-            <span className="line">I build apps and sites</span>
+            <span className="line">Mobile technology</span>
             <span className="line">
-              people actually <em>keep</em>
+              built for <em>business.</em>
             </span>
-            <span className="line">coming back to.</span>
           </h1>
           <img
             className="hero-portrait"
@@ -284,22 +283,22 @@ function Hero() {
         </div>
         <div className="hero-foot">
           <p className="hero-description">
-            I’m Axel. Four of my apps are live right now, for a radio station, a
-            health insurer, a telehealth service and a skincare brand. Together
-            they have passed 55K downloads. On the web, I built the official
-            site for JKUAT Cougars Rugby Club. I write mostly Flutter and work
-            with clients wherever they are.
+            I’m Axel, a senior mobile engineer and technology consultant.
+            I help organizations build and modernize iOS and Android products,
+            with experience in digital banking, payments, healthcare, media
+            and enterprise integrations. Based in Kenya, available for
+            international engineering and consulting engagements.
           </p>
           <div className="hero-actions">
             <a
-              href="#work"
+              href="#contact"
               className="button primary"
               onClick={trackExternal("hero_cta_click")}
             >
-              See the work <Arrow />
+              Discuss your project <Arrow />
             </a>
-            <a href="#contact" className="text-link">
-              Tell me about your project <Arrow diagonal />
+            <a href="#work" className="text-link">
+              Explore selected work <Arrow diagonal />
             </a>
           </div>
         </div>
@@ -566,17 +565,16 @@ function About() {
           </h2>
           <div className="about-description">
             <p className="reveal">
-              Most of my projects start with something mildly annoying.
-              Insurance members phoning an office just to check their cover.
-              Radio listeners jumping between three apps to follow one station.
-              I like turning that into an app that does the job the moment you
-              open it.
+              My work starts with understanding the business problem. I have
+              contributed to production mobile applications across financial
+              services, healthcare, media and enterprise technology, with
+              attention to reliable integrations and maintainable software.
             </p>
             <p className="reveal">
-              Day to day I write Flutter. I reach for Kotlin or Swift when the
-              platform asks for it, and I build the backend myself with
-              Firebase, Supabase or Spring Boot. You deal with the person
-              writing the code from the first call to the store release.
+              Flutter is my core mobile toolkit, supported by Kotlin and Swift.
+              I work with backend APIs, Firebase, Supabase, Go and Spring Boot.
+              I can contribute to an existing engineering team or support a
+              defined consulting engagement from discovery to release.
             </p>
             <a href="#contact" className="text-link reveal">
               Say hello <Arrow diagonal />
@@ -633,14 +631,24 @@ const SERVICES = [
     "Flutter, Dart, Kotlin, Swift",
   ],
   [
-    "Websites",
-    "Fast, responsive sites and web apps that explain your business clearly. This one included.",
-    "React, responsive layouts, web apps",
+    "Digital banking and payments",
+    "Mobile financial services, authentication, transaction workflows and secure integration with existing systems.",
+    "Fintech, REST APIs, mobile security",
   ],
   [
     "Backend and integrations",
-    "Sign-in, databases, push notifications and the APIs your app talks to.",
-    "Firebase, Supabase, Spring Boot",
+    "Reliable APIs, authentication, databases and integrations that connect mobile products to business systems.",
+    "Go, Firebase, Supabase, Spring Boot",
+  ],
+  [
+    "Application modernization",
+    "Improve existing products through architecture reviews, maintainability improvements and release support.",
+    "Architecture, performance, testing",
+  ],
+  [
+    "Enterprise web applications",
+    "Responsive web applications and customer portals for business workflows.",
+    "React, TypeScript, Go",
   ],
 ];
 
@@ -664,7 +672,7 @@ function Expertise() {
       <SectionHeading
         id="expertise-heading"
         label="Expertise"
-        aside="One person, the whole stack."
+        aside="Engineering services for established teams and growing businesses."
       >
         What I can <em>help with.</em>
       </SectionHeading>
